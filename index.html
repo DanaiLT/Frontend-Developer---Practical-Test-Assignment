@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PLAIMANAS</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="mobile-menu-icon" id="mobile-menu-btn">
+        <i class="ph ph-list"></i>
+      </div>
+      <div class="nav-language-wrapper">
+        <button id="currentLang" class="lang-btn">
+          TH - THB <i class="ph-fill ph-caret-down"></i>
+        </button>
+        <div class="lang-dropdown">
+          <a href="#" id="switchLang">EN - USD</a>
+        </div>
+      </div>
+      <div class="nav-menu">
+        <a href="#" class="menu">Women</a>
+        <a href="#" class="menu">Collections</a>
+        <div class="nav-item-has-dropdown">
+          <div class="menu editorial-toggle">
+            <a href="#" class="menu">Editorial</a>
+            <i class="ph-fill ph-caret-down"></i>
+          </div>
+          <div class="editorial-overlay">
+            <div class="overlay-content">
+              <h3>EDITORIAL</h3>
+              <ul class="overlay-links">
+                <li><a href="#">A.S.C</a></li>
+                <li><a href="#">BAZAAR</a></li>
+                <li><a href="#">ELLE</a></li>
+                <li><a href="#">GQ</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="menu">News</a>
+        <a href="#" class="menu">Stories</a>
+      </div>
+      <div class="nav-signin">
+        <a href="#">Sign In</a>
+        <a href="#"><i class="ph ph-bag"></i></a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-video-wrapper">
+        <video
+          src="source/video/banner.mp4"
+          class="banner-video"
+          autoplay
+          loop
+          muted
+        ></video>
+      </div>
+      <h1 class="title-overlay">PLAIMANAS</h1>
+    </header>
+
+    <section class="highlight-section">
+      <div class="highlight-block center">
+        <div class="img-container square">
+          <img src="source/image/product-1.jpg" alt="Accessory" />
+          <h2 class="overlay-text">NEW</h2>
+        </div>
+        <div class="text-content">
+          <h3>Sed egestas, nibh a condimentum imperdiet</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+            nisl non rhoncus commodo, turpis elit ultricies justo, vitae
+            molestie quam justo ut lacus. Proin vitae
+          </p>
+        </div>
+      </div>
+
+      <div class="highlight-block wide">
+        <div class="img-container rectangle">
+          <video
+            class="red-tint"
+            src="source/video/compress-product-2.mp4"
+            type="video/mp4"
+            muted
+            autoplay
+            loop
+            playsinline
+          ></video>
+          <h2 class="overlay-text">BESTSELLER</h2>
+        </div>
+        <div class="text-content">
+          <h3>Sed egestas, nibh a condimentum imperdiet</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+            nisl non rhoncus commodo, turpis elit ultricies justo, vitae
+            molestie quam justo ut lacus. Proin vitae
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="collections">
+      <div class="collection-item full-width">
+        <div class="img-wrapper">
+          <img
+            src="source/image/collection-1.jpg"
+            alt="Ocean Texture"
+            class="default-img"
+          />
+          <video
+            src="source/video/compress-hover-collection-1.mp4"
+            autoplay
+            loop
+            muted
+            alt="red women"
+            class="hover-img"
+          ></video>
+        </div>
+        <h3>COLLECTION 01</h3>
+      </div>
+      <div class="collection-row">
+        <div class="collection-item half-width">
+          <div class="img-wrapper">
+            <img
+              src="source/image/collection-2.jpg"
+              alt="Lips"
+              class="default-img"
+            />
+            <img
+              src="source/image/hover-collection-2.jpg"
+              alt="women"
+              class="hover-img"
+            />
+          </div>
+          <h3>COLLECTION 02</h3>
+        </div>
+        <div class="collection-item half-width">
+          <div class="img-wrapper">
+            <img
+              src="source/image/collection-3.jpg"
+              alt="Flower"
+              class="default-img"
+            />
+            <img
+              src="source/image/hover-collection-2.jpg"
+              alt="women"
+              class="hover-img"
+            />
+          </div>
+          <h3>COLLECTION 03</h3>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrapper">
+      <div class="marquee">
+        <span>
+          <span>NEW ARRIVAL</span>
+          <img src="source/image/arrow-left.png" class="arrow" />
+          <span>BEST SELLING</span>
+          <img src="source/image/arrow-right.png" class="arrow" />
+          <span>NEW ARRIVAL</span>
+          <img src="source/image/arrow-left.png" class="arrow" />
+          <span>BEST SELLING</span>
+          <img src="source/image/arrow-right.png" class="arrow" />
+        </span>
+        <span>
+          <span>NEW ARRIVAL</span>
+          <img src="source/image/arrow-left.png" class="arrow" />
+          <span>BEST SELLING</span>
+          <img src="source/image/arrow-right.png" class="arrow" />
+          <span>NEW ARRIVAL</span>
+          <img src="source/image/arrow-left.png" class="arrow" />
+          <span>BEST SELLING</span>
+          <img src="source/image/arrow-right.png" class="arrow" />
+        </span>
+      </div>
+    </div>
+
+    <div class="info-bar">
+      <div class="info-item">
+        <h4>WORLDWIDE SHIPPING</h4>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie
+          quam justo ut lacus. Proin vitae
+        </p>
+      </div>
+      <div class="info-item">
+        <h4>CUSTOMER SERVICE</h4>
+        <p>
+          <u>Lorem ipsum dolor sit amet</u>u>, consectetur adipiscing elit. Nam
+          ornare, nisl non rhoncus commodo, turpis elit ultricies justo, vitae
+          molestie quam justo ut lacus. Proin vitae
+        </p>
+      </div>
+      <div class="info-item">
+        <h4>SECURE PAYMENT</h4>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo, turpis elit ultricies justo, vitae molestie
+          quam justo ut lacus. Proin vitae
+        </p>
+      </div>
+    </div>
+
+    <section class="faq-container">
+      <div class="faq-header">
+        <h2>FREQUENTLY ASKED QUESTIONS</h2>
+        <p>Just ask if you have any questions, we're here to help.</p>
+        <div class="questions-container">
+          <input type="radio" disabled name="faq" id="order" />
+          <label for="order">
+            <div class="pill">ORDERS</div>
+          </label>
+          <input type="radio" name="faq" id="shipping" />
+          <label for="shipping">
+            <div class="pill">SHIPPING</div>
+          </label>
+          <input type="radio" name="faq" id="return-and-exchanges" checked />
+          <label for="return-and-exchanges">
+            <div class="pill">RETURN & EXCHANGES</div>
+          </label>
+          <input type="radio" disabled name="faq" id="sizing-and-products" />
+          <label for="sizing-and-products">
+            <div class="pill">SIZING & PRODUCTS</div>
+          </label>
+        </div>
+      </div>
+
+      <div class="accordion active" data-category="return-and-exchanges">
+        <div class="accordion-item">
+          <div class="accordion-title">
+            <span>WHAT IS YOUR RETURN POLICY?</span>
+            <i class="ph ph-caret-down"></i>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Items can be returned within 14 days of receipt, provided they are
+              unworn, unwashed, and in original condition with tags attached.
+            </p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-title">
+            <span>CAN I EXCHANGE FOR A DIFFERENT SIZE?</span>
+            <i class="ph ph-caret-down"></i>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-title">
+            <span>ARE SALE ITEMS REFUNDABLE?</span>
+            <i class="ph ph-caret-down"></i>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion" data-category="shipping">
+        <div class="accordion-item">
+          <div class="accordion-title">
+            <span>Do you offer international shipping?</span>
+            <i class="ph ph-caret-down"></i>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Items can be returned within 14 days of receipt, provided they are
+              unworn, unwashed, and in original condition with tags attached.
+            </p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-title">
+            <span>How long does delivery take?</span>
+            <i class="ph ph-caret-down"></i>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-title">
+            <span>How can I track my order?</span>
+            <i class="ph ph-caret-down"></i>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inquiry-section">
+      <div class="inquiry-title">
+        <h2>MAKE AN INQUIRY</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+          nisl non rhoncus commodo.
+        </p>
+      </div>
+      <form class="inquiry-form">
+        <div class="radio-row">
+          <label><input type="radio" name="type" checked /> Onsite</label>
+          <label><input type="radio" name="type" /> Hybrid</label>
+        </div>
+        <div class="input-row">
+          <input type="text" placeholder="First Name*" required />
+          <input
+            type="email"
+            placeholder="Email Address"
+            required
+            value="Plaimanas@gmail.com"
+            readonly
+          />
+        </div>
+        <div class="input-row">
+          <input type="tel" placeholder="Phone Number*" required />
+          <div class="custom-select-wrapper">
+            <input
+              type="text"
+              id="subjectInput"
+              placeholder="Select Subject*"
+              readonly
+              required
+            />
+            <i class="ph ph-caret-down select-icon"></i>
+
+            <div class="custom-options">
+              <div class="option">General inquiry</div>
+              <div class="option">Job Application</div>
+              <div class="option">Media & Press</div>
+            </div>
+          </div>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="privacy" />
+          <label for="privacy">I agree to the privacy policy</label>
+        </div>
+        <button type="submit" class="btn-black">SEND</button>
+      </form>
+    </section>
+
+    <button onclick="window.location.href = 'index.html'" class="homepage-link">
+      Homepage
+    </button>
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>ABOUT</h4>
+          <a href="#">Woman</a>
+          <a href="#">Collections</a>
+          <a href="#">Editorial</a>
+          <a href="#">Stories</a>
+        </div>
+        <div class="footer-col">
+          <h4>HELP</h4>
+          <a href="#">Payment notification</a>
+          <a href="#">Customer Service</a>
+          <a href="#">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>SOCIAL</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+        </div>
+        <div class="footer-col">
+          <h4>LEGAL</h4>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+        <div class="footer-col newsletter">
+          <h4>NEWSLETTER</h4>
+          <div class="news-input">
+            <input type="email" placeholder="Email" />
+            <button>SUBSCRIBE</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© PLAIMANAS</span>
+        <span>Web by ::*</span>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

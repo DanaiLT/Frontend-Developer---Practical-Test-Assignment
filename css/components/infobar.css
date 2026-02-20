@@ -1,0 +1,48 @@
+.info-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 100px;
+  padding: 140px 180px;
+  text-align: left;
+  justify-content: center;
+  border-bottom: 1px solid #eee;
+}
+
+.info-item h4 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.info-item p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.1;
+}
+
+@media (max-width: 1024px) {
+  .info-bar {
+    padding: 80px 40px;
+    gap: 40px;
+  }
+  .info-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .info-bar {
+    padding: 60px 20px;
+    gap: 40px;
+  }
+
+  .info-bar {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .info-item {
+    text-align: start;
+    align-items: start;
+    max-width: 85%;
+  }
+}

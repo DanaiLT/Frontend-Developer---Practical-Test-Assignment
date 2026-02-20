@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "base.css";
+
+@import "components/navbar.css";
+@import "components/hero.css";
+@import "components/highlights.css";
+@import "components/collections.css";
+@import "components/marquee.css";
+@import "components/infobar.css";
+@import "components/faq.css";
+@import "components/inquiry.css";
+@import "components/footer.css";
